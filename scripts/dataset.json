@@ -94,7 +94,6 @@
   }
  ],
  "point": {
-  "strict": true,
   "own": [
    "official_published_point",
    "source_point_selected"
@@ -102,12 +101,25 @@
   "host": [
    "host_reference_only_not_outlet"
   ],
+  "unverified": [
+   "publisher_brand_pin_candidate",
+   "research_open_poi_source_point",
+   "unresolved"
+  ],
+  "rejected": [
+   "source_point_held",
+   "hold_shared_site_unit_identity"
+  ],
   "notWhen": [
    {
     "count_level_reason": [
      "point_held"
     ]
    }
+  ],
+  "raw": [
+   "raw_source_latitude",
+   "raw_source_longitude"
   ]
  },
  "venueLinks": [
@@ -126,6 +138,20 @@
    ]
   }
  ],
+ "logos": {
+  "status": {
+   "collected": "own",
+   "not_found": "none",
+   "not_applicable": "none",
+   "not_collected": "none"
+  },
+  "rolePattern": "^บทบาท: ([^|]+?) \\|",
+  "roles": {
+   "โลโก้ตรงแบรนด์": "brand",
+   "เครื่องหมายที่ใช้ร่วมกัน": "shared_banner"
+  },
+  "darkPattern": "พื้นหลัง: พื้นเข้ม"
+ },
  "personLabel": "ร้านเฟอร์นิเจอร์และของแต่งบ้าน (ไม่แสดงชื่อบุคคล)",
  "grain": "one listing of the research master (02_STORES): a store a brand's or a retailer's own source lists — furniture, DIY and home improvement, kitchenware — not a field-verified shopfront",
  "countRuleTh": "นับหนึ่งรายการต่อสาขาร้านเฟอร์นิเจอร์ ของแต่งบ้าน วัสดุปรับปรุงบ้าน และเครื่องครัว ตามรายชื่อที่แบรนด์หรือผู้ค้าปลีกเผยแพร่ ที่ระบุจังหวัดได้ ไม่รวมรายการที่ทะเบียนวิจัยพักไว้ เคาน์เตอร์ของแบรนด์ในร้านอื่น และสาขาที่แหล่งเพิ่งประกาศเปิด",
@@ -133,7 +159,7 @@
  "limitations": [
   "Listings are source observations (brands' and retailers' own store locators and dealer lists), not field-verified operating furniture and DIY stores.",
   "Coverage is what the research collected, not a census of every one of the furniture and DIY stores in Thailand.",
-  "A point is the one the research master selected for the listing from its source, or the reference point of the place the listing stands in — not a surveyed entrance or unit.",
+  "A point is the one the research master selected for the listing from its source, the reference point of the place the listing stands in, or a point the master records without having selected it (drawn as “position not verified”) — never a surveyed entrance or unit.",
   "A province read from the linked venue, the point or the address, when the master records no province label, is marked on the row.",
   "Public access to a listing does not establish a redistribution or commercial reuse right; brand marks belong to their owners.",
   "Do not infer sales, footfall, income or demand from presence."

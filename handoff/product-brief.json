@@ -2,8 +2,8 @@
   "schemaVersion": "1.3.0",
   "documentType": "product-brief",
   "productId": "citymeter-furniture",
-  "productVersion": "0.1.0",
-  "updatedOn": "2026-12-24",
+  "productVersion": "0.2.0",
+  "updatedOn": "2026-12-25",
   "language": "th-TH",
   "languages": [
     "th",
@@ -13,13 +13,13 @@
   "repository": "https://github.com/montri-th/furniture",
   "liveUrl": "https://montri-th.github.io/furniture/",
   "citymeterPagesUrl": "https://citymeter.pages.dev/furniture/",
-  "releaseTag": "20261224-r1",
+  "releaseTag": "20261225-r1",
   "delivery": {
-    "cacheTag": "?v=20261224-r1"
+    "cacheTag": "?v=20261225-r1"
   },
   "shell": {
     "name": "citymeter-shell",
-    "version": "0.7.7"
+    "version": "0.7.8"
   },
   "builtFrom": {
     "repository": "https://github.com/montri-th/opticalshops",
@@ -40,37 +40,66 @@
     "rows": "the focused selection: pins, counters, table",
     "scopeRows": "filters before any area selection: the first finding's denominator, the choropleth, the charts, exclusive/shared",
     "cohorts": {
+      "all": 4301,
       "listed": 2353,
       "review": 1948,
-      "default": "listed"
-    }
+      "default": "all"
+    },
+    "totals": "area totals, brand counts and the first finding leave out duplicates and parts of a listed place (nonAdditive)"
   },
+  "everyListing": {
+    "rule": "every listing of the research register is shown with its status (at the owner's request, release 0.2.0)",
+    "records": 4301,
+    "passTheCountRule": 2353,
+    "withoutAProvince": 0,
+    "outOfTotals": 23,
+    "positionNotVerified": 206
+  },
+  "areaMeasure": "brands; one brand's outlets when the filters leave exactly one brand (at the owner's request, release 0.2.0); an area at zero gets no map label",
   "firstAha": {
     "rule": "share of distinct brands held by the three registry neighbourhoods with most brands (union, a brand counted once), per selection",
     "fixtures": {
       "areas": [
         "CMN-TH-XE4EE678023",
         "CMN-TH-636BC89A7A",
-        "CMN-TH-X75DE24017E"
+        "CMN-TH-7E7A5ECD6B"
       ],
       "names": [
         "รังสิต–ฟิวเจอร์พาร์ค",
         "วงแหวนรามอินทรา",
-        "ย่านบางกะปิ (แกนการค้าลาดพร้าว)"
+        "ย่านเซ็นทรัลพระราม 2"
       ],
-      "brands": 15,
-      "totalBrands": 95,
-      "outlets": 28,
-      "totalOutlets": 2353
+      "brands": 19,
+      "totalBrands": 109,
+      "listings": 46,
+      "totalListings": 4278
     },
     "camera": "city preset (pitch 56, bearing 28) framing the three, the bottom edge above the legend (pitchedPadding)"
+  },
+  "venueCampus": {
+    "rule": "a listing in a mall shows every building of the mall's checked site (at the owner's request, release 0.2.0)",
+    "module": "js/shell/venue-campus.js",
+    "ownedBy": "the shared shell (citymeter-shell 0.7.8): never edited in one repository",
+    "sites": {
+      "path": "../shoppingcenter/data/venue-sites.json",
+      "from": "CityMETER · Shopping Center",
+      "count": 394,
+      "checked": [
+        "2026-11-06",
+        "2026-12-16"
+      ]
+    },
+    "buildings": "the basemap's OpenStreetMap buildings; CityMETER's own only where OpenStreetMap has none",
+    "heights": "basemap or modelled heights, for the picture: not a measurement",
+    "notDrawn": "a shop's unit inside the mall",
+    "withoutASite": "the building the mall's own point stands in"
   },
   "data": {
     "master": {
       "title": "CityMETER Furniture, DIY & Kitchenware Stores Thailand — Research Master",
       "tab": "02_STORES",
-      "exportSha256": "a4bce789f46f8d134e0b2b375bb8ab05711cd3feac9ae5013473f3b03c600217",
-      "exportedOn": "2026-12-24",
+      "exportSha256": "b5cf78d237993a6a43c9cb70613de0d43051ef712f187305ae9379e4e4e5b61c",
+      "exportedOn": "2026-12-25",
       "rows": 4301
     },
     "countRule": {
@@ -78,46 +107,57 @@
       "en": "One count per store of a furniture, home-decoration, home-improvement or kitchenware brand, as the brand or a retailer publishes it, with a province; listings the research register holds, a brand's counters inside another store and stores a source only announces are not counted."
     },
     "files": {
-      "data/shops.json": "b18826b51da724617515f15b2b2534361979baf8649ea99fb0dcdab52b4b7fa3",
-      "data/neighborhoods.geojson": "385d67b456f93a8067b3b4d771c0c450de79f67b2924bebe86ada17d4454ea4c",
-      "data/provinces.geojson": "0a8a515616bc343e7298d7c7172b47c823906bd7a07e3beee4973a2822debe69",
-      "data/venue-buildings.geojson": "3bea557840ccf47820bae6b17d16d688bc3f14b579765bff4c570843f492f006",
-      "data/brand-logos.json": "441c9787fa94d9d0b81616d7eb06fc1b1904bc81a3ce5c74c8fba97024dd8905",
-      "data/venue-logos.json": "cca92a0f51b0cce79bf5e2a31414e4e471b762bbafb9591859ba3ad7686e2e0e"
+      "data/shops.json": "829cf295d61c0ade4e8cb03caaa9f442a63e1d80c5e578269df0069439abc4f1",
+      "data/neighborhoods.geojson": "e606ed3a6df4f8b6460800423743d750b0f0c2795e30600f24e6657fd5ef31a7",
+      "data/provinces.geojson": "4402ac8a11e804e19785db36f01ec362dee808b31b4ed7727f065a9a6be7cf1c",
+      "data/venue-buildings.geojson": "b97ad55a93f5adb055fa0fbd0594793ab2ef087b502bff3de123daa75a1ba174",
+      "data/brand-logos.json": "55c1947683c6c4dd40d766f96545019dce8add71e55f36e69be00dbe98ba3298",
+      "data/venue-logos.json": "0adb25f84e01915ef04cc6ea7d37d7db079c15ef9dd1332f4fb9e6ac4ca76de4",
+      "assets/brand-logos.svg": "a94a3cfd8cd07cacdbcbad56894a601c4e52bc1d88092e32c70e2d592dbe2aa4",
+      "assets/venue-logos.svg": "3c062c6f4d068b4e320bb4d9ee43d7c99b985d1b09c800c58f9c643bd32e9972",
+      "assets/brand-logos-manifest.json": "b746186f019f7d07eeb1508eacbceb850806d10d755602277d9ccc273cc15b1c"
     },
     "counts": {
       "records": 4301,
       "listed": 2353,
+      "waiting": 1948,
+      "withProvince": 4301,
+      "outOfTotals": 23,
+      "placed": 2865,
+      "placedBy": {
+        "unverified": 206,
+        "own": 2510,
+        "venue": 149
+      },
+      "brands": 109,
+      "listedBrands": 95,
+      "provinces": 77,
+      "venues": 116,
+      "neighbourhoods": 207,
+      "inNeighbourhoods": 429,
+      "segments": {
+        "furniture": 1221,
+        "diy": 2045,
+        "kitchen": 875,
+        "office": 136,
+        "other": 1
+      },
       "review": {
         "not_counted": 123,
         "held": 1747,
         "duplicate": 23,
         "closed": 9,
         "planned": 46
-      },
-      "listedPlaced": 2060,
-      "placedBy": {
-        "own": 2002,
-        "venue": 58
-      },
-      "brands": 95,
-      "provinces": 77,
-      "venues": 116,
-      "neighbourhoods": 200,
-      "listedInNeighbourhoods": 292,
-      "segments": {
-        "diy": 1983,
-        "office": 136,
-        "furniture": 163,
-        "kitchen": 70,
-        "other": 1
       }
+    },
+    "sourceLinksWithheld": {
+      "line_id": 1
     },
     "checkedRange": [
       "2026-11-03",
       "2026-12-20"
     ],
-    "exportedOn": "2026-12-24"
+    "exportedOn": "2026-12-25"
   },
   "areaContext": {
     "measure": "population",
@@ -127,18 +167,37 @@
     "en": "Registered population",
     "rule": "context for the area, never a number of customers; no forecast; one definition per line"
   },
+  "logos": {
+    "brands": {
+      "onPage": 109,
+      "withMark": 97,
+      "ownMark": 87,
+      "markOfAnotherParty": 10,
+      "notShown": {
+        "file_not_readable": 1,
+        "no_file_in_register": 11
+      },
+      "spriteBytes": 516826
+    },
+    "venues": {
+      "withMark": 58,
+      "of": 116
+    },
+    "rights": "marks belong to their owners; collecting a file is not a trademark licence"
+  },
   "notPublished": [
     "telephone numbers",
     "street addresses",
+    "e-mail addresses",
+    "LINE accounts and personal accounts, also inside a source link (the site is named instead)",
     "personal names",
     "researcher notes",
-    "links into the research workspace",
-    "brand and venue logos (this release)"
+    "links into the research workspace"
   ],
   "limitations": [
     "Listings are source observations (brands' and retailers' own store locators and dealer lists), not field-verified operating furniture and DIY stores.",
     "Coverage is what the research collected, not a census of every one of the furniture and DIY stores in Thailand.",
-    "A point is the one the research master selected for the listing from its source, or the reference point of the place the listing stands in — not a surveyed entrance or unit.",
+    "A point is the one the research master selected for the listing from its source, the reference point of the place the listing stands in, or a point the master records without having selected it (drawn as “position not verified”) — never a surveyed entrance or unit.",
     "A province read from the linked venue, the point or the address, when the master records no province label, is marked on the row.",
     "Public access to a listing does not establish a redistribution or commercial reuse right; brand marks belong to their owners.",
     "Do not infer sales, footfall, income or demand from presence."
