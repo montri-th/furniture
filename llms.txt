@@ -1,12 +1,16 @@
 # CityMETER · Furniture and DIY
 
-> Furniture and DIY stores across Thailand by brand, venue and neighbourhood: 2,353 outlets the research register counts (4,301 records; 1,948 under review), 95 distinct brands, 77 provinces, 116 venues and 200 neighbourhoods of the CityMETER central neighbourhood registry. Research data exported 2026-12-24; a public demo, not production.
+> The furniture and DIY store listings of the CityMETER research register by brand, venue and neighbourhood: 4,301 listings, 2,353 of which pass the register's count rule (the other 1,948 wait for a check or are not counted, each with its reason), 109 distinct brands, 77 provinces, 116 venues and 207 neighbourhoods of the CityMETER central neighbourhood registry. The sheet was read on 2026-12-25; a public demo, not production.
 
 What one figure means:
-- outlet (สาขา) = one record of the research register that its count rule accepts: One count per store of a furniture, home-decoration, home-improvement or kitchenware brand, as the brand or a retailer publishes it, with a province; listings the research register holds, a brand's counters inside another store and stores a source only announces are not counted. Not a field-verified open shop.
+- listing (รายการ) = one record of the research register, shown with its status at the owner's request. Not a field-verified open shop, and not a census of Thailand.
+- passes the count rule (ผ่านเกณฑ์นับ) = One count per store of a furniture, home-decoration, home-improvement or kitchenware brand, as the brand or a retailer publishes it, with a province; listings the research register holds, a brand's counters inside another store and stores a source only announces are not counted.
+- area totals, colours and brand counts use every listing except duplicates and parts of a listed place (23), which are shown beside the listing they belong to. 0 listings have no province yet.
+- outlet (สาขา) = a listing of one brand, the unit of the map, the legend and the first finding while the filters leave exactly one brand; otherwise areas count brands.
 - brand (แบรนด์) = distinct brand label; a listing without a brand counts as one brand under its own name.
-- point = the source's own point (2,002), the host complex point the register records (0) or the point of the CityMETER venue the listing names (58). A host or venue point is a reference, never the shop's entrance. 293 outlets have no point: they stay in their province's counts and in the table.
+- point = the source's own point (2,510), the host complex point the register records (0) the point of the CityMETER venue the listing names (149), or a point the register has not selected or checked (206, drawn hollow: “position not verified”). A host or venue point is a reference, never the shop's entrance. 1,436 listings have no point: they stay in the table and in their province's counts.
 - neighbourhood (ย่าน) = a draft outline of the CityMETER central neighbourhood registry, as CityMETER · Commercial District publishes it; membership by point-in-polygon; not an administrative boundary.
+- brand mark = the mark the research register holds for the brand, matched by SHA-256 and brand id (97 of 109 brands; 10 are another party's and say so). Marks belong to their owners; showing one is not a trademark licence.
 - colour = the LDS 0.9.7 count scale, all 41 samples by rank among the values on screen; 0 is a measured zero, never missing.
 - area context = Registered population of the country or a province over time, read from CityMETER · Administrative Area: context for the area, never a number of customers.
 
@@ -15,4 +19,4 @@ Do not infer sales, footfall, income, demand or market share from shop presence.
 - Page: https://montri-th.github.io/furniture/
 - Method: DATA_METHOD.md
 - Product statement: PRODUCT_STATEMENT.md
-- Data: data/shops.json (meta, rows, centers, brands), data/neighborhoods.geojson, data/provinces.geojson, data/venue-buildings.geojson
+- Data: data/shops.json (meta, rows, centers, brands), data/brand-logos.json, data/venue-logos.json, data/neighborhoods.geojson, data/provinces.geojson, data/venue-buildings.geojson
