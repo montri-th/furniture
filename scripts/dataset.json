@@ -1,0 +1,141 @@
+{
+ "registryId": "research.TH.furniture",
+ "datasetKey": "furniture",
+ "datasetName": "CityMETER Furniture and DIY Thailand",
+ "nameTh": "เฟอร์นิเจอร์ อุปกรณ์ตกแต่งและเครื่องครัว",
+ "masterTitle": "CityMETER Furniture, DIY & Kitchenware Stores Thailand — Research Master",
+ "tabs": {
+  "stores": "02_STORES",
+  "brands": "01_BRANDS",
+  "venues": "07_SHOPPING_CENTERS"
+ },
+ "id": {
+  "store": "outlet_id",
+  "brand": "brand_id"
+ },
+ "listed": [
+  {
+   "counting_status": [
+    "source_listed_outlet"
+   ]
+  }
+ ],
+ "reviewFrom": [
+  "counting_status"
+ ],
+ "segments": [
+  {
+   "key": "diy",
+   "th": "วัสดุและของใช้ปรับปรุงบ้าน (DIY)",
+   "short": "DIY",
+   "en": "DIY and home improvement",
+   "shortEn": "DIY",
+   "when": [
+    {
+     "segment": [
+      "DIY / Home Improvement"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "office",
+   "th": "เฟอร์นิเจอร์สำนักงาน",
+   "short": "สำนักงาน",
+   "en": "Office furniture",
+   "shortEn": "Office",
+   "when": [
+    {
+     "segment": [
+      "office_furniture"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "kitchen",
+   "th": "เครื่องครัวและครัวบิลต์อิน",
+   "short": "เครื่องครัว",
+   "en": "Kitchenware and fitted kitchens",
+   "shortEn": "Kitchen",
+   "when": [
+    {
+     "segment": [
+      "fitted_kitchen",
+      "kitchenware"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "furniture",
+   "th": "เฟอร์นิเจอร์และของแต่งบ้าน",
+   "short": "เฟอร์นิเจอร์",
+   "en": "Furniture and home decoration",
+   "shortEn": "Furniture",
+   "when": [
+    {
+     "segment": [
+      "furniture",
+      "furniture_and_homeware",
+      "furniture_specialist",
+      "rugs_carpets_home_decor"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "other",
+   "th": "ร้านอื่นในทะเบียน",
+   "short": "อื่น ๆ",
+   "en": "Other stores",
+   "shortEn": "Other",
+   "rest": true
+  }
+ ],
+ "point": {
+  "strict": true,
+  "own": [
+   "official_published_point",
+   "source_point_selected"
+  ],
+  "host": [
+   "host_reference_only_not_outlet"
+  ],
+  "notWhen": [
+   {
+    "count_level_reason": [
+     "point_held"
+    ]
+   }
+  ]
+ },
+ "venueLinks": [
+  {
+   "id": "common_retail_venue_ids",
+   "status": "common_retail_venue_link_status",
+   "ok": [
+    "named_host_exact_or_curated_alias"
+   ]
+  },
+  {
+   "id": "citymeter_shopping_center_id",
+   "status": "common_retail_venue_link_status",
+   "ok": [
+    "named_host_exact_or_curated_alias"
+   ]
+  }
+ ],
+ "personLabel": "ร้านเฟอร์นิเจอร์และของแต่งบ้าน (ไม่แสดงชื่อบุคคล)",
+ "grain": "one listing of the research master (02_STORES): a store a brand's or a retailer's own source lists — furniture, DIY and home improvement, kitchenware — not a field-verified shopfront",
+ "countRuleTh": "นับหนึ่งรายการต่อสาขาร้านเฟอร์นิเจอร์ ของแต่งบ้าน วัสดุปรับปรุงบ้าน และเครื่องครัว ตามรายชื่อที่แบรนด์หรือผู้ค้าปลีกเผยแพร่ ที่ระบุจังหวัดได้ ไม่รวมรายการที่ทะเบียนวิจัยพักไว้ เคาน์เตอร์ของแบรนด์ในร้านอื่น และสาขาที่แหล่งเพิ่งประกาศเปิด",
+ "countRuleEn": "One count per store of a furniture, home-decoration, home-improvement or kitchenware brand, as the brand or a retailer publishes it, with a province; listings the research register holds, a brand's counters inside another store and stores a source only announces are not counted.",
+ "limitations": [
+  "Listings are source observations (brands' and retailers' own store locators and dealer lists), not field-verified operating furniture and DIY stores.",
+  "Coverage is what the research collected, not a census of every one of the furniture and DIY stores in Thailand.",
+  "A point is the one the research master selected for the listing from its source, or the reference point of the place the listing stands in — not a surveyed entrance or unit.",
+  "A province read from the linked venue, the point or the address, when the master records no province label, is marked on the row.",
+  "Public access to a listing does not establish a redistribution or commercial reuse right; brand marks belong to their owners.",
+  "Do not infer sales, footfall, income or demand from presence."
+ ]
+}
