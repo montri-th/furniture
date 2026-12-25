@@ -13,6 +13,7 @@
   "store": "outlet_id",
   "brand": "brand_id"
  },
+ "venueLinkReviewed": "candidate_confirmed_by_citymeter_review",
  "listed": [
   {
    "counting_status": [
@@ -127,7 +128,8 @@
    "id": "common_retail_venue_ids",
    "status": "common_retail_venue_link_status",
    "ok": [
-    "named_host_exact_or_curated_alias"
+    "named_host_exact_or_curated_alias",
+    "candidate_confirmed_by_citymeter_review"
    ]
   },
   {
@@ -143,14 +145,18 @@
    "collected": "own",
    "not_found": "none",
    "not_applicable": "none",
-   "not_collected": "none"
+   "not_collected": "none",
+   "หาไฟล์ไม่พบ": "none"
   },
   "rolePattern": "^บทบาท: ([^|]+?) \\|",
   "roles": {
    "โลโก้ตรงแบรนด์": "brand",
    "เครื่องหมายที่ใช้ร่วมกัน": "shared_banner"
   },
-  "darkPattern": "พื้นหลัง: พื้นเข้ม"
+  "darkPattern": "พื้นหลัง: พื้นเข้ม",
+  "pictureShowsContact": [
+   "1750cd58ac6b66c139f8f700b922a8e24df15d5d608d51260ba73a6653fd4b46"
+  ]
  },
  "personLabel": "ร้านเฟอร์นิเจอร์และของแต่งบ้าน (ไม่แสดงชื่อบุคคล)",
  "grain": "one listing of the research master (02_STORES): a store a brand's or a retailer's own source lists — furniture, DIY and home improvement, kitchenware — not a field-verified shopfront",

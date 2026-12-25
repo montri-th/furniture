@@ -8,14 +8,14 @@
   "scope": "Identify brands on pins, lists and details of this demo.",
   "rightsStatement": "Brand marks remain the property of their owners. Collecting a file and showing it to identify a brand in this demo is not a trademark licence and implies no endorsement."
  },
- "rule": "Each mark is a rendition of the file the research register records for the brand (SHA-256 checked): scaled down uniformly to at most 160 px on its longer side, never enlarged, cropped, recoloured or traced; WebP or PNG, whichever is smaller; an SVG of at most 30,000 bytes is carried as it is. Backing plates: 61 on LDS surface-soft stone #E5E9E6, 6 on white #FFFFFF, 30 on dark #182327.",
- "renditionRule": "r3-side160-svg30000-q90-ceil12000",
- "masterExportSha256": "b5cf78d237993a6a43c9cb70613de0d43051ef712f187305ae9379e4e4e5b61c",
+ "rule": "Each mark is a rendition of the file the research register records for the brand (SHA-256 checked): scaled down uniformly to at most 160 px on its longer side, never enlarged, recoloured or traced, and shown without the wide blank margin some files keep round a small mark (4 files; the box shown is in the manifest, no pixel of a mark is cut); WebP or PNG, whichever is smaller; an SVG of at most 30,000 bytes is carried as it is. Backing plates: 62 on LDS surface-soft stone #E5E9E6, 5 on white #FFFFFF, 30 on dark #182327.",
+ "renditionRule": "r5-side160-svg30000-q90-ceil12000",
+ "masterExportSha256": "c79c00b1577cb934d060e8b67cec473f5ecc66d0fbd951f5faf898e34e3176ce",
  "outputs": [
   {
    "path": "assets/brand-logos.svg",
-   "sha256": "a94a3cfd8cd07cacdbcbad56894a601c4e52bc1d88092e32c70e2d592dbe2aa4",
-   "bytes": 516826,
+   "sha256": "a165bd2f1706cd28b5d4bf8d526dd3c4d6bf37d31d630a4b501afa76d087633d",
+   "bytes": 516016,
    "symbols": 91
   }
  ],
@@ -30,13 +30,13 @@
    "shared_banner": 10
   },
   "notShown": {
-   "file_not_readable": 1,
-   "no_file_in_register": 11
+   "no_file_in_register": 11,
+   "picture_shows_contact": 1
   },
   "brandsWithoutRegisterRow": 0,
   "registerBrandsWithoutListing": 397,
   "sourceLinksWithheld": {
-   "line_id": 4
+   "line_id": 3
   }
  },
  "inputs": [
@@ -186,13 +186,19 @@
    "originalMime": "image/jpeg",
    "originalWidth": 200,
    "originalHeight": 200,
-   "renditionSHA256": "09be38bc4ed08f809a308ebf4e7f8e34fcf08ecf3b1475616c4c9740046be242",
-   "renditionBytes": 776,
+   "renditionSHA256": "765f2574f8c668c7c37f389fa78e3e1ec5fa3b97b9710d15268319b2cd0901ef",
+   "renditionBytes": 1010,
    "renditionMime": "image/webp",
-   "renditionWidth": 160,
-   "renditionHeight": 160,
-   "rendition": "scaled",
+   "renditionWidth": 117,
+   "renditionHeight": 35,
+   "rendition": "reencoded",
    "encoding": "lossy-q90",
+   "shownBox": [
+    43,
+    80,
+    160,
+    115
+   ],
    "symbols": [
     {
      "id": "logo-117faeea1723de73-d",
@@ -204,34 +210,6 @@
    "brands": [
     {
      "id": "BR-dae2f8a8f8572a",
-     "role": "brand"
-    }
-   ]
-  },
-  {
-   "originalSHA256": "1750cd58ac6b66c139f8f700b922a8e24df15d5d608d51260ba73a6653fd4b46",
-   "originalBytes": 7088,
-   "originalMime": "image/jpeg",
-   "originalWidth": 200,
-   "originalHeight": 200,
-   "renditionSHA256": "6f41ccd9d57484e618d5d95fa26d28a50c054641479301660fe9ad7c63fdad96",
-   "renditionBytes": 4482,
-   "renditionMime": "image/webp",
-   "renditionWidth": 160,
-   "renditionHeight": 160,
-   "rendition": "scaled",
-   "encoding": "lossy-q90",
-   "symbols": [
-    {
-     "id": "logo-1750cd58ac6b66c1-w",
-     "file": "assets/brand-logos.svg",
-     "background": "#FFFFFF",
-     "backgroundBasis": "opaque_white_edge"
-    }
-   ],
-   "brands": [
-    {
-     "id": "BR-a0c779cc6f5568",
      "role": "brand"
     }
    ]
@@ -862,13 +840,19 @@
    "originalMime": "image/jpeg",
    "originalWidth": 200,
    "originalHeight": 200,
-   "renditionSHA256": "71b5b519bb565a0683c98f7113ce684bca92be4f20feef4206377602156b9f7f",
-   "renditionBytes": 2486,
+   "renditionSHA256": "db8d7c2b9425953e986cec423ac96f5018ef63ee8cf32eb941664274a9426726",
+   "renditionBytes": 2474,
    "renditionMime": "image/webp",
    "renditionWidth": 160,
-   "renditionHeight": 160,
+   "renditionHeight": 53,
    "rendition": "scaled",
    "encoding": "lossy-q90",
+   "shownBox": [
+    4,
+    71,
+    197,
+    135
+   ],
    "symbols": [
     {
      "id": "logo-4e2c9151b4182f73-w",
@@ -890,13 +874,19 @@
    "originalMime": "image/png",
    "originalWidth": 10000,
    "originalHeight": 10000,
-   "renditionSHA256": "178a27b5b8b12432b4aa3326834e6c47493efe9805d2d515cadf360f19040140",
-   "renditionBytes": 1212,
+   "renditionSHA256": "9c5911b894b4898f57c99df279bf8b6b8343187f49166c096ff580a738445a62",
+   "renditionBytes": 1606,
    "renditionMime": "image/webp",
    "renditionWidth": 160,
-   "renditionHeight": 160,
+   "renditionHeight": 64,
    "rendition": "scaled",
    "encoding": "lossless",
+   "shownBox": [
+    1883,
+    3736,
+    8473,
+    6359
+   ],
    "symbols": [
     {
      "id": "logo-50ce1b6ec706f9ca-d",
@@ -1881,6 +1871,34 @@
    ]
   },
   {
+   "originalSHA256": "b5be0da5f1c53341c8f4f28f4395aa3ec9d8e3d1f3ec318963ecdae21d7cb551",
+   "originalBytes": 920316,
+   "originalMime": "image/png",
+   "originalWidth": 26814,
+   "originalHeight": 4552,
+   "renditionSHA256": "e9b5e2bb958e8620d525caeb855c29352bcb56e63a5d382aabe36aef53513399",
+   "renditionBytes": 3266,
+   "renditionMime": "image/webp",
+   "renditionWidth": 160,
+   "renditionHeight": 27,
+   "rendition": "scaled",
+   "encoding": "lossless",
+   "symbols": [
+    {
+     "id": "logo-b5be0da5f1c53341-s",
+     "file": "assets/brand-logos.svg",
+     "background": "#E5E9E6",
+     "backgroundBasis": "default"
+    }
+   ],
+   "brands": [
+    {
+     "id": "BR-d8d222c86c6ffd",
+     "role": "brand"
+    }
+   ]
+  },
+  {
    "originalSHA256": "b8a1db257f5e3b1b4ae664870d228aeb762d12996f9690540cdbc3bdcbe718a9",
    "originalBytes": 2856,
    "originalMime": "image/png",
@@ -1970,13 +1988,19 @@
    "originalMime": "image/png",
    "originalWidth": 150,
    "originalHeight": 150,
-   "renditionSHA256": "1bf7d88417dc61673b3970b59da0c8bb3e6ffb57d095cc9d990ca516b8cc2ae2",
-   "renditionBytes": 1760,
+   "renditionSHA256": "e44a43c72ba1fb91edbcb69e2f709a4b57173e8b17e0777a7f42a1d9243aee87",
+   "renditionBytes": 1758,
    "renditionMime": "image/webp",
    "renditionWidth": 150,
-   "renditionHeight": 150,
+   "renditionHeight": 63,
    "rendition": "reencoded",
    "encoding": "lossless",
+   "shownBox": [
+    0,
+    44,
+    150,
+    107
+   ],
    "symbols": [
     {
      "id": "logo-c0bde4a1dfb57115-w",
@@ -2620,13 +2644,6 @@
    "status": "not_found"
   },
   {
-   "id": "BR-d8d222c86c6ffd",
-   "reason": "file_not_readable",
-   "status": "collected",
-   "sha256": "b5be0da5f1c53341c8f4f28f4395aa3ec9d8e3d1f3ec318963ecdae21d7cb551",
-   "detail": "DecompressionBombError"
-  },
-  {
    "id": "BR-2c27633bf65fd1",
    "reason": "no_file_in_register",
    "status": "not_found"
@@ -2672,9 +2689,15 @@
    "status": "not_found"
   },
   {
+   "id": "BR-a0c779cc6f5568",
+   "reason": "picture_shows_contact",
+   "status": "collected",
+   "sha256": "1750cd58ac6b66c139f8f700b922a8e24df15d5d608d51260ba73a6653fd4b46"
+  },
+  {
    "id": "FUR-BR-927ddf78d1602f9f971a",
    "reason": "no_file_in_register",
-   "status": "not_collected"
+   "status": "หาไฟล์ไม่พบ"
   }
  ]
 }

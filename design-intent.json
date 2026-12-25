@@ -1,6 +1,6 @@
 {
  "artifact": "CityMETER Furniture and DIY — 3D-first, neighbourhood-first map of furniture and DIY stores in Thailand (the code of CityMETER Furniture and DIY 0.1.9, itself built from CityMETER Luxury Brands 0.8.4)",
- "productVersion": "0.2.0",
+ "productVersion": "0.2.1",
  "updatedOn": "2026-12-25",
  "ldsVersion": "0.9.7",
  "release": "v0.9.7-owner.1",
@@ -36,7 +36,7 @@
   "empty, map-failure and load-error paths with actions"
  ],
  "validation": {
-  "status": "release 0.2.0 verification recorded in handoff/VERIFICATION.md",
+  "status": "release 0.2.1 verification recorded in handoff/VERIFICATION.md",
   "scope": "Applied LDS assets, fonts and rendered interfaces. No blanket LDS, CVD, native-device or market-completeness claim."
  },
  "layoutContract": {
@@ -68,11 +68,12 @@
    "ownMark": 87,
    "markOfAnotherParty": 10,
    "notShown": {
-    "file_not_readable": 1,
-    "no_file_in_register": 11
+    "no_file_in_register": 11,
+    "picture_shows_contact": 1
    }
   },
-  "delivery": "renditions at most 160 px on the longer side (never enlarged, cropped, recoloured or traced) as symbols in 1 SVG sprite file(s); assets/brand-logos-manifest.json records the original and the rendition hash of each",
+  "delivery": "renditions at most 160 px on the longer side (never enlarged, recoloured or traced; a wide blank margin round a small mark is left out, 4 files) as symbols in 1 SVG sprite file(s); assets/brand-logos-manifest.json records the original and the rendition hash of each, and the box shown when a margin was left out",
+  "notUsed": "a file whose picture shows a telephone number (scripts/dataset.json logos.pictureShowsContact, by hash)",
   "anotherPartysMark": "a parent place's mark, a group's banner, a retailer's copy or a past mark keeps its role, and its accessible name says whose mark it is",
   "plate": "an opaque picture keeps the colour of its own corners; a transparent mark stands on the LDS surface-soft stone, on the dark plate when the register or its own light pixels ask for it",
   "rights": "marks belong to their owners; collecting a file is not a trademark licence"
@@ -85,9 +86,14 @@
  "venueVisibility": "host extrusion installed before every massing tier (MapLibre depth order = draw order) and drawn again on top by the venue x-ray custom layer (scissored depth clear) — visible and clickable at any pan, pitch or zoom",
  "venueLogos": {
   "rule": "the marks CityMETER Shopping Center publishes, matched by venue id only",
-  "venuesWithMark": 58,
-  "venues": 116,
+  "venuesWithMark": 71,
+  "venues": 239,
   "delivery": "symbols in assets/venue-logos.svg"
+ },
+ "venueLinks": {
+  "rule": "a listing stands in a venue only by an id whose link the research register records as confirmed (scripts/dataset.json venueLinks); a candidate or a name links nothing",
+  "shown": "the venue's name and mark, its whole campus in 3D, and its reference point when the listing has no point of its own, worded as a reference point",
+  "notLinked": "ยังไม่ผูกกับศูนย์หรือสถานที่: the link is not confirmed; it does not say the shop stands outside a mall"
  },
  "everyListing": {
   "rule": "every listing of the research register is in the default view with its status: it passes the sheet's count rule, or it waits for a check with the reason (at the owner's request, release 0.2.0)",
