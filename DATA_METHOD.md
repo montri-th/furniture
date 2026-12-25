@@ -1,6 +1,6 @@
 # Data and method
 
-CityMETER · Furniture and DIY รุ่น 0.3.3 · ชุดข้อมูล Furniture and DIY Thailand · แหล่ง ชีตวิจัย CityMETER (`research.TH.furniture` แท็บ `02_STORES`) · อ่านชีต 25 ธ.ค. 2569 · ตรวจรายการระหว่าง 3 พ.ย. 2569 – 20 ธ.ค. 2569 · ขอบเขต ทั้งประเทศ จังหวัด เขต/อำเภอ แขวง/ตำบล และย่านตามทะเบียนย่านกลาง CityMETER
+CityMETER · Furniture and DIY รุ่น 0.3.4 · ชุดข้อมูล Furniture and DIY Thailand · แหล่ง ชีตวิจัย CityMETER (`research.TH.furniture` แท็บ `02_STORES`) · อ่านชีต 25 ธ.ค. 2569 · ตรวจรายการระหว่าง 3 พ.ย. 2569 – 20 ธ.ค. 2569 · ขอบเขต ทั้งประเทศ จังหวัด เขต/อำเภอ แขวง/ตำบล และย่านตามทะเบียนย่านกลาง CityMETER
 
 ไฟล์ส่งออกของชีตวิจัยอยู่นอก repo (SHA-256 `c79c00b1577cb934d060e8b67cec473f5ecc66d0fbd951f5faf898e34e3176ce` · 4,301 แถว) หน้าเว็บอ่านเฉพาะช่องที่ต้องใช้ ไม่มีเบอร์โทร ที่อยู่ หรือชื่อบุคคล
 
