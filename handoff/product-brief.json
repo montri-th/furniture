@@ -2,8 +2,8 @@
   "schemaVersion": "1.3.0",
   "documentType": "product-brief",
   "productId": "citymeter-furniture",
-  "productVersion": "0.3.5",
-  "updatedOn": "2026-12-25",
+  "productVersion": "0.3.6",
+  "updatedOn": "2026-12-26",
   "language": "th-TH",
   "languages": [
     "th",
@@ -13,9 +13,9 @@
   "repository": "https://github.com/montri-th/furniture",
   "liveUrl": "https://montri-th.github.io/furniture/",
   "citymeterPagesUrl": "https://citymeter.pages.dev/furniture/",
-  "releaseTag": "20261225-r8",
+  "releaseTag": "20261225-r9",
   "delivery": {
-    "cacheTag": "?v=20261225-r8"
+    "cacheTag": "?v=20261225-r9"
   },
   "shell": {
     "name": "citymeter-shell",
@@ -78,15 +78,15 @@
     "rule": "a listing outside every linked mall shows the building its own point stands in (3 m at a wall), else the nearest within 25 m, said as not confirmed (at the owner's request, release 0.3.0)",
     "module": "js/shell/venue-campus.js installPlaceBuildings",
     "measured": {
-      "on": "2026-12-25",
+      "on": "2026-12-26",
       "with": "CityMETER building footprints (V4); the page asks OpenStreetMap first, so a pin may read differently there",
-      "listingsOnTheirOwnPoint": 2455,
+      "listingsOnTheirOwnPoint": 2410,
       "noFootprintsThereToMeasure": 104,
-      "inside": 1128,
-      "nearestUpTo5m": 112,
-      "nearest5to10m": 234,
-      "nearest10to25m": 355,
-      "noneWithin25m": 522
+      "inside": 1100,
+      "nearestUpTo5m": 110,
+      "nearest5to10m": 233,
+      "nearest10to25m": 351,
+      "noneWithin25m": 513
     }
   },
   "firstAha": {
@@ -139,11 +139,11 @@
   },
   "venueLinks": {
     "rule": "by venue id, only where the research register records the link as confirmed; never a candidate, never a name",
-    "listings": 413,
-    "passTheCountRule": 318,
-    "confirmedByTheReviewOfPublicTenantRosters": 183,
-    "onTheVenuesReferencePoint": 152,
-    "venues": 239
+    "listings": 458,
+    "passTheCountRule": 330,
+    "confirmedByTheReviewOfPublicTenantRosters": 228,
+    "onTheVenuesReferencePoint": 157,
+    "venues": 264
   },
   "changes": {
     "from": "0.2.1",
@@ -162,8 +162,8 @@
     "master": {
       "title": "CityMETER Furniture, DIY & Kitchenware Stores Thailand — Research Master",
       "tab": "02_STORES",
-      "exportSha256": "c79c00b1577cb934d060e8b67cec473f5ecc66d0fbd951f5faf898e34e3176ce",
-      "exportedOn": "2026-12-25",
+      "exportSha256": "af17aa645bc81fc26e1d8c22092bfe8cbcbc6726109810d75912a18be7287a13",
+      "exportedOn": "2026-12-26",
       "rows": 4301
     },
     "countRule": {
@@ -171,15 +171,15 @@
       "en": "One count per store of a furniture, home-decoration, home-improvement or kitchenware brand, as the brand or a retailer publishes it, with a province; listings the research register holds, a brand's counters inside another store and stores a source only announces are not counted."
     },
     "files": {
-      "data/shops.json": "2402463f2268af9cd8a3f4bb0ead0e723f7f429498400abbef265c1c42d0f263",
-      "data/neighborhoods.geojson": "bff34ebc5671fce21673fcc5132fde216f94bda65beeae687e223787abafe97d",
-      "data/provinces.geojson": "136ca280e53e42bd6b2bf97ef927f52952c6b7e1fe2c97560d46d94c942562b4",
-      "data/venue-buildings.geojson": "040f242fbb0c8e1d975312cfd19aed79929ab5424177977396663c37eddd24d8",
-      "data/brand-logos.json": "0fcde55a24d44986619d3291ef6c8863156feee19aa4aafacabe514e10b8e77c",
-      "data/venue-logos.json": "b9e73d7a88cdcde30145f40ebb31a4850cf689e42ea57fed676e58451487d4c9",
+      "data/shops.json": "f2ccdeea19d9a73203ea6a83c3cebd08993569f655aea9b50aadc1cf56a60ff0",
+      "data/neighborhoods.geojson": "7bc8381bca75d8cd1df74359569307fcfef87e295509be1081652ffe4080d662",
+      "data/provinces.geojson": "366d599b4b6233b787fcd19c6dbbfedeaec112da044eb88d85feba93cc4d1ceb",
+      "data/venue-buildings.geojson": "e8af393e531689a97f3ed859dd77df21fd78663d233877959320e35240c7b27f",
+      "data/brand-logos.json": "6e09c47d26009ffa3455d0da36d7dd9017f9723923629d0759ebe1413d0d9ba7",
+      "data/venue-logos.json": "4a6a03a7c40f76307a066b0cf2ac36804205163ddd8df174c522f744f0e44350",
       "assets/brand-logos.svg": "a165bd2f1706cd28b5d4bf8d526dd3c4d6bf37d31d630a4b501afa76d087633d",
       "assets/venue-logos.svg": "ca0dfbac80422cc43c7a527020283bf26f73692363cc16607b68cf5815433980",
-      "assets/brand-logos-manifest.json": "b8ce3678c82ed84e43fa11fe145d3f41b46fa2c2c1f08a74fe3131ff1d957c3a"
+      "assets/brand-logos-manifest.json": "f4cbcd08157f9d81de1f1d5f099ae2dde2f8928c821141bda636d76048273dc4"
     },
     "counts": {
       "records": 4301,
@@ -190,15 +190,15 @@
       "placed": 2867,
       "placedBy": {
         "unverified": 205,
-        "own": 2510,
-        "venue": 152
+        "own": 2505,
+        "venue": 157
       },
       "brands": 109,
       "listedBrands": 95,
       "provinces": 77,
-      "venues": 239,
+      "venues": 264,
       "neighbourhoods": 207,
-      "inNeighbourhoods": 430,
+      "inNeighbourhoods": 431,
       "segments": {
         "furniture": 1221,
         "diy": 2045,
@@ -221,7 +221,7 @@
       "2026-11-03",
       "2026-12-20"
     ],
-    "exportedOn": "2026-12-25"
+    "exportedOn": "2026-12-26"
   },
   "areaContext": {
     "measure": "population",
@@ -246,7 +246,7 @@
     },
     "venues": {
       "withMark": 71,
-      "of": 239
+      "of": 264
     },
     "rights": "marks belong to their owners; collecting a file is not a trademark licence"
   },

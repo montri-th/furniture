@@ -1,7 +1,7 @@
 {
  "artifact": "CityMETER Furniture and DIY — 3D-first, neighbourhood-first map of furniture and DIY stores in Thailand (the code of CityMETER Furniture and DIY 0.1.9, itself built from CityMETER Luxury Brands 0.8.4)",
- "productVersion": "0.3.5",
- "updatedOn": "2026-12-25",
+ "productVersion": "0.3.6",
+ "updatedOn": "2026-12-26",
  "ldsVersion": "0.9.7",
  "release": "v0.9.7-owner.1",
  "revision": "standalone-0.9.7-r1",
@@ -87,7 +87,7 @@
  "venueLogos": {
   "rule": "the marks CityMETER Shopping Center publishes, matched by venue id only",
   "venuesWithMark": 71,
-  "venues": 239,
+  "venues": 264,
   "delivery": "symbols in assets/venue-logos.svg"
  },
  "venueLinks": {
