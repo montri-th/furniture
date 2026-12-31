@@ -1,0 +1,130 @@
+{
+ "schema": "citymeter-brand-groups/1",
+ "asOf": "2026-12-30",
+ "source": {
+  "th": "ชีตวิจัยบริษัทแม่ของแบรนด์ ทีมวิจัย Landometer อ่าน 30 ธ.ค. 2569 แต่ละแบรนด์มีหน้าอ้างอิงที่ผู้อ่านคนที่สองเปิดแล้วพบข้อความนั้น",
+  "en": "Research sheet of brands’ parent companies, Landometer research team, read 30 Dec 2026; each brand has a page where a second reader found it said"
+ },
+ "brands": 17,
+ "groups": {
+  "BR-0d570063005951": {
+   "group": "Nitori Group",
+   "th": "นิโตริ กรุ๊ป",
+   "basis": "official page",
+   "source": "Nitori Thailand",
+   "url": "https://www.nitori.co.th/pages/privacy-policy"
+  },
+  "BR-0e79172671f59f": {
+   "group": "Ikano Retail",
+   "th": "อิคาโน่ รีเทล",
+   "basis": "official page",
+   "source": "IKEA Thailand",
+   "url": "https://www.ikea.com/th/en/newsroom/corporate-news/ikano-retail-owner-of-ikea-thailand-posts-eur-1-09-billion-in-total-turnover-pub6691e130/"
+  },
+  "BR-2b01ecae487877": {
+   "group": "Central Group",
+   "th": "กลุ่มเซ็นทรัล",
+   "basis": "annual report",
+   "source": "Central Retail One Report",
+   "url": "https://hub.optiwise.io/storage/13/annual-report/2025/crc-ar2025-en.pdf#page=72"
+  },
+  "BR-3f367a1caccdb2": {
+   "group": "Minor International",
+   "th": "ไมเนอร์",
+   "basis": "official page",
+   "source": "Minor International",
+   "url": "https://www.minor.com/en/lifestyle/affiliated-companies"
+  },
+  "BR-46dfba45ec66d0": {
+   "group": "LocknLock",
+   "th": "ล็อกแอนด์ล็อก",
+   "basis": "official page",
+   "source": "LocknLock",
+   "url": "https://www.locknlock.com/eng/util/global-network/"
+  },
+  "BR-4c25aaaf708556": {
+   "group": "HomePro",
+   "th": "โฮมโปร",
+   "basis": "official page",
+   "source": "HomePro",
+   "url": "https://www.homepro.co.th/m/aboutus/history.jsp"
+  },
+  "BR-5586882d123077": {
+   "group": "Franke Group",
+   "th": "ฟรังเก้ กรุ๊ป",
+   "basis": "other page",
+   "source": "artemis-holding.com",
+   "url": "https://www.artemis-holding.com/global/en/about-us/group-structure.html"
+  },
+  "BR-5ad2407aba0b3c": {
+   "group": "SB Furniture Group",
+   "th": "เอสบี เฟอร์นิเจอร์ กรุ๊ป",
+   "basis": "other page",
+   "source": "positioningmag.com",
+   "url": "https://positioningmag.com/insight/47307"
+  },
+  "BR-675e4ecf24aa3d": {
+   "group": "Häfele Group",
+   "th": "เฮเฟเล่",
+   "basis": "official page",
+   "source": "Häfele Thailand",
+   "url": "https://hafelethailand.com/wp-content/uploads/2026/03/Lighting-Brochure-2026_P-1-356.pdf#page=355"
+  },
+  "BR-6d2b3c667cefd6": {
+   "group": "Verasu Group",
+   "th": "วีรสุ กรุ๊ป",
+   "basis": "other page",
+   "source": "th.linkedin.com",
+   "url": "https://th.linkedin.com/company/verasu"
+  },
+  "BR-845c038d584d72": {
+   "group": "SCG",
+   "th": "เอสซีจี",
+   "basis": "other page",
+   "source": "kasikornsecurities.com",
+   "url": "https://www.kasikornsecurities.com/medias/ksec/upload/form/Investment_Banking_Service/SCGD.pdf#page=84"
+  },
+  "BR-8c1d38bd9fa0ad": {
+   "group": "Central Group",
+   "th": "กลุ่มเซ็นทรัล",
+   "basis": "official page",
+   "source": "Central Group",
+   "url": "https://www.centralgroup.com/en/newsroom/corporate-news/477/central-retail-marches-ahead-to-position-crc-thai-watsadu-as-no1-in-omnichannel-home-improvement-market"
+  },
+  "BR-92edc8f001b6c8": {
+   "group": "Minor International",
+   "th": "ไมเนอร์",
+   "basis": "official page",
+   "source": "Minor Lifestyle",
+   "url": "https://minorlifestyle.com/"
+  },
+  "BR-9a5c86e40ec0a8": {
+   "group": "MR. D.I.Y. Holding (Thailand)",
+   "th": "มิสเตอร์ ดี.ไอ.วาย. โฮลดิ้ง (ประเทศไทย)",
+   "basis": "official page",
+   "source": "MR D.I.Y. Group",
+   "url": "https://corporate.mrdiy.com/misc/agm/2026/Circular_to_Shareholders_2025.pdf#page=10"
+  },
+  "BR-e42c8a129ce43b": {
+   "group": "Suksawad Group",
+   "th": "สุขสวัสดิ์ กรุ๊ป",
+   "basis": "other page",
+   "source": "suksawad.co.th",
+   "url": "https://www.suksawad.co.th/contact.php"
+  },
+  "BR-f38af9095fce3f": {
+   "group": "Central Group",
+   "th": "กลุ่มเซ็นทรัล",
+   "basis": "annual report",
+   "source": "Central Retail Form 56-1 One Report",
+   "url": "https://hub.optiwise.io/storage/13/annual-report/2025/crc-ar2025-en.pdf#page=72"
+  },
+  "BR-f50d463dedddde": {
+   "group": "SCG",
+   "th": "เอสซีจี",
+   "basis": "official page",
+   "source": "SCG HOME Online",
+   "url": "https://www.scghome.com/store/scghome-online-headquarter-bangkok"
+  }
+ }
+}
