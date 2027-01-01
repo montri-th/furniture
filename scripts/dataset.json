@@ -97,10 +97,12 @@
  "point": {
   "own": [
    "official_published_point",
-   "source_point_selected"
+   "source_point_selected",
+   "published_point_cited"
   ],
   "host": [
-   "host_reference_only_not_outlet"
+   "host_reference_only_not_outlet",
+   "host_venue_linked"
   ],
   "unverified": [
    "publisher_brand_pin_candidate",
@@ -121,6 +123,9 @@
   "raw": [
    "raw_source_latitude",
    "raw_source_longitude"
+  ],
+  "unverifiedRole": [
+   "no_selected_outlet_point"
   ]
  },
  "venueLinks": [
