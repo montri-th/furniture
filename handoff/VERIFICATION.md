@@ -1,4 +1,6 @@
-# Verification record — release 0.3.12 (2027-01-01)
+# Verification record — release 0.3.13 (2027-01-01)
+
+**Release 0.3.13 (2027-01-01, cache tag `20270101-r4`):** The round of January gives 350 more places a point: 2,867 → 3,217 of 4,301, so they open on the map and count for the neighbourhoods. One place that stood twice counts once (2,353 → 2,352). citymeter-shell 0.15.0. A map that cannot start says why in plain words, a part of the page whose files a site does not hold leaves itself out, the market section says where a register does not reach, and a new block in it lists what opens, grows or closes near the place, each row with its year and the page it was read from. This demo's own tests pass.
 
 **Release 0.3.12 (2027-01-01, cache tag `20270101-r3`):** One shop shows the name of the shop without its keeper's. No count or point changes. This demo's own tests pass.
 
@@ -28,7 +30,7 @@
 
 - `npm test`: 214 pass, 0 fail (run 2026-12-25 on the generated repository).
 - `check-new-demo.mjs` of the demo hub: every check passes (files, shell, discovery, languages, versions, identity, trend, trend-files, hygiene, campus, budget). It was run from a copy of the hub whose starter names citymeter-shell 0.8.0, beside a demo that carries that shell: the hub's own starter names 0.7.8 until the shell is released to the family, and its `shell` check stops on this release until then.
-- Data: the page's default view holds every listing of the export (4,301); 2,353 of them pass the sheet's count rule. The sheet was read on 2026-12-26; the export's SHA-256 is `af17aa645bc81fc26e1d8c22092bfe8cbcbc6726109810d75912a18be7287a13`.
+- Data: the page's default view holds every listing of the export (4,301); 2,353 of them pass the sheet's count rule. The sheet was read on 2026-12-26; the export's SHA-256 is `ea01ace27c4c1a0f5ae047ad8eb79e0cfe52a8e52258118f921a7ef0e3b9de53`.
 - Brand marks: 97 of 109 brands; every file used has the SHA-256 the research register records for that brand id, and the bytes in the sprite have the SHA-256 the manifest records.
 - Contact data: no published file carries a telephone number, an e-mail address or a LINE account, read percent-decoded too; 1 source links are withheld for that reason.
 

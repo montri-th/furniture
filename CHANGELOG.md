@@ -2,6 +2,13 @@
 
 Newest first. Figures are listings in the research register on the day it was read, not a count of every shop in Thailand.
 
+## 0.3.13 — 2027-01-01
+
+- 4,301 listings, 2,352 pass the count rule.
+- The round of January gives 350 more places a point: 2,867 → 3,217 of 4,301, so they open on the map and count for the neighbourhoods.
+- One place that stood twice counts once (2,353 → 2,352).
+- citymeter-shell 0.15.0. A map that cannot start says why in plain words, a part of the page whose files a site does not hold leaves itself out, the market section says where a register does not reach, and a new block in it lists what opens, grows or closes near the place, each row with its year and the page it was read from.
+
 ## 0.3.12 — 2027-01-01
 
 - One shop shows the name of the shop without its keeper's. No count or point changes.
