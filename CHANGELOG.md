@@ -2,6 +2,10 @@
 
 Newest first. Figures are listings in the research register on the day it was read, not a count of every shop in Thailand.
 
+## 0.3.12 — 2027-01-01
+
+- One shop shows the name of the shop without its keeper's. No count or point changes.
+
 ## 0.3.11 — 2027-01-01
 
 - Where the page is published its register arrives in parts: the whole country at once, with every point to about a kilometre, and the exact point and the sources of a place when a reader looks at its province.
